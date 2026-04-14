@@ -1,0 +1,7 @@
+C:\Users\hp\source\repos\Calculate_YDHM\bin\Debug\Calculate_YDHM.exe.config
+C:\Users\hp\source\repos\Calculate_YDHM\bin\Debug\Calculate_YDHM.exe
+C:\Users\hp\source\repos\Calculate_YDHM\bin\Debug\Calculate_YDHM.pdb
+C:\Users\hp\source\repos\Calculate_YDHM\obj\Debug\Calculate_YDHM.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\Calculate_YDHM\obj\Debug\Calculate_YDHM.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\Calculate_YDHM\obj\Debug\Calculate_YDHM.exe
+C:\Users\hp\source\repos\Calculate_YDHM\obj\Debug\Calculate_YDHM.pdb

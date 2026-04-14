@@ -1,0 +1,7 @@
+C:\Users\hp\Desktop\Practice Problems\Chk_Privious_Dates\bin\Debug\Chk_Privious_Dates.exe.config
+C:\Users\hp\Desktop\Practice Problems\Chk_Privious_Dates\bin\Debug\Chk_Privious_Dates.exe
+C:\Users\hp\Desktop\Practice Problems\Chk_Privious_Dates\bin\Debug\Chk_Privious_Dates.pdb
+C:\Users\hp\Desktop\Practice Problems\Chk_Privious_Dates\obj\Debug\Chk_Privious_Dates.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\Practice Problems\Chk_Privious_Dates\obj\Debug\Chk_Privious_Dates.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Practice Problems\Chk_Privious_Dates\obj\Debug\Chk_Privious_Dates.exe
+C:\Users\hp\Desktop\Practice Problems\Chk_Privious_Dates\obj\Debug\Chk_Privious_Dates.pdb

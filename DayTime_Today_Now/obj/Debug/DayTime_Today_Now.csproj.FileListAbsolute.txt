@@ -1,0 +1,7 @@
+C:\Users\hp\source\repos\DayTime_Today_Now\bin\Debug\DayTime_Today_Now.exe.config
+C:\Users\hp\source\repos\DayTime_Today_Now\bin\Debug\DayTime_Today_Now.exe
+C:\Users\hp\source\repos\DayTime_Today_Now\bin\Debug\DayTime_Today_Now.pdb
+C:\Users\hp\source\repos\DayTime_Today_Now\obj\Debug\DayTime_Today_Now.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\DayTime_Today_Now\obj\Debug\DayTime_Today_Now.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\DayTime_Today_Now\obj\Debug\DayTime_Today_Now.exe
+C:\Users\hp\source\repos\DayTime_Today_Now\obj\Debug\DayTime_Today_Now.pdb

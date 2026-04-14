@@ -1,0 +1,7 @@
+C:\Users\hp\Desktop\Practice Problems\Printing_dates_Privious\bin\Debug\Printing_dates_Privious.exe.config
+C:\Users\hp\Desktop\Practice Problems\Printing_dates_Privious\bin\Debug\Printing_dates_Privious.exe
+C:\Users\hp\Desktop\Practice Problems\Printing_dates_Privious\bin\Debug\Printing_dates_Privious.pdb
+C:\Users\hp\Desktop\Practice Problems\Printing_dates_Privious\obj\Debug\Printing_dates_Privious.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\Practice Problems\Printing_dates_Privious\obj\Debug\Printing_dates_Privious.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Practice Problems\Printing_dates_Privious\obj\Debug\Printing_dates_Privious.exe
+C:\Users\hp\Desktop\Practice Problems\Printing_dates_Privious\obj\Debug\Printing_dates_Privious.pdb

@@ -1,0 +1,14 @@
+C:\Users\hp\Desktop\Practice Problems\Current_Date_Time\bin\Debug\Current_Date_Time.exe.config
+C:\Users\hp\Desktop\Practice Problems\Current_Date_Time\bin\Debug\Current_Date_Time.exe
+C:\Users\hp\Desktop\Practice Problems\Current_Date_Time\bin\Debug\Current_Date_Time.pdb
+C:\Users\hp\Desktop\Practice Problems\Current_Date_Time\obj\Debug\Current_Date_Time.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\Practice Problems\Current_Date_Time\obj\Debug\Current_Date_Time.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Practice Problems\Current_Date_Time\obj\Debug\Current_Date_Time.exe
+C:\Users\hp\Desktop\Practice Problems\Current_Date_Time\obj\Debug\Current_Date_Time.pdb
+C:\Users\hp\Desktop\Date manipulation Programs\Current_Date_Time\obj\Debug\Current_Date_Time.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\Date manipulation Programs\Current_Date_Time\obj\Debug\Current_Date_Time.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Date manipulation Programs\Current_Date_Time\obj\Debug\Current_Date_Time.exe
+C:\Users\hp\Desktop\Date manipulation Programs\Current_Date_Time\obj\Debug\Current_Date_Time.pdb
+C:\Users\hp\Desktop\Date manipulation Programs\Current_Date_Time\bin\Debug\Current_Date_Time.exe.config
+C:\Users\hp\Desktop\Date manipulation Programs\Current_Date_Time\bin\Debug\Current_Date_Time.exe
+C:\Users\hp\Desktop\Date manipulation Programs\Current_Date_Time\bin\Debug\Current_Date_Time.pdb
